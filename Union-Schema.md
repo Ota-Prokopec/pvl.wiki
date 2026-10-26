@@ -81,8 +81,8 @@ None.
 
 ## Source
 
-*   [`unionInterpretedSchema.ts`](../../packages/schema/src/schemas/unionInterpretedSchema.ts): `UnionInterpretedSchema`, `UNION_SCHEMA_ISSUE_MESSAGE`
-*   [`schemas/unionSchema.ts`](../../packages/schema-compiler/src/schemas/unionSchema.ts): `UnionSchema`
-*   [`schemas/schema.ts`](../../packages/schema-compiler/src/schemas/schema.ts): `findUncompilableDiagnostics`
+*   [`unionInterpretedSchema.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/schema/src/schemas/unionInterpretedSchema.ts): `UnionInterpretedSchema`, `UNION_SCHEMA_ISSUE_MESSAGE`
+*   [`schemas/unionSchema.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/schema-compiler/src/schemas/unionSchema.ts): `UnionSchema`
+*   [`schemas/schema.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/schema-compiler/src/schemas/schema.ts): `findUncompilableDiagnostics`
 
-Further reading: [schema-types.md](../specification/schema/schema-types.md), [compilation.md](../specification/schema-compiler/compilation.md#what-reads-statically).
+Further reading: [schema-types.md](https://github.com/Ota-Prokopec/pvl/blob/main/docs/specification/schema/schema-types.md), [compilation.md](https://github.com/Ota-Prokopec/pvl/blob/main/docs/specification/schema-compiler/compilation.md#what-reads-statically).

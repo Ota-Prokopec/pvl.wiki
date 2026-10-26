@@ -113,8 +113,8 @@ flowchart TD
 
 ## Source
 
-*   [`numberInterpretedSchema.ts`](../../packages/schema/src/schemas/numberInterpretedSchema.ts): `NumberInterpretedSchema`, `NUMBER_SCHEMA_ISSUE_MESSAGE`
-*   [`schemas/numberSchema.ts`](../../packages/schema-compiler/src/schemas/numberSchema.ts): `NumberSchema`
-*   [`emitters/numberSchemaEmitter.ts`](../../packages/schema-compiler/src/emitters/numberSchemaEmitter.ts): `NumberSchemaEmitter`
+*   [`numberInterpretedSchema.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/schema/src/schemas/numberInterpretedSchema.ts): `NumberInterpretedSchema`, `NUMBER_SCHEMA_ISSUE_MESSAGE`
+*   [`schemas/numberSchema.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/schema-compiler/src/schemas/numberSchema.ts): `NumberSchema`
+*   [`emitters/numberSchemaEmitter.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/schema-compiler/src/emitters/numberSchemaEmitter.ts): `NumberSchemaEmitter`
 
-Further reading: [schema-types.md](../specification/schema/schema-types.md).
+Further reading: [schema-types.md](https://github.com/Ota-Prokopec/pvl/blob/main/docs/specification/schema/schema-types.md).

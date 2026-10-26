@@ -92,8 +92,8 @@ None.
 
 ## Source
 
-*   [`enumInterpretedSchema.ts`](../../packages/schema/src/schemas/enumInterpretedSchema.ts): `EnumInterpretedSchema`, `ENUM_SCHEMA_ISSUE_MESSAGE`
-*   [`schemas/enumSchema.ts`](../../packages/schema-compiler/src/schemas/enumSchema.ts): `EnumSchema`
-*   [`emitters/enumSchemaEmitter.ts`](../../packages/schema-compiler/src/emitters/enumSchemaEmitter.ts): `EnumSchemaEmitter`
+*   [`enumInterpretedSchema.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/schema/src/schemas/enumInterpretedSchema.ts): `EnumInterpretedSchema`, `ENUM_SCHEMA_ISSUE_MESSAGE`
+*   [`schemas/enumSchema.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/schema-compiler/src/schemas/enumSchema.ts): `EnumSchema`
+*   [`emitters/enumSchemaEmitter.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/schema-compiler/src/emitters/enumSchemaEmitter.ts): `EnumSchemaEmitter`
 
-Further reading: [schema-types.md](../specification/schema/schema-types.md), [ADR-0009](../adr/0009-enum-accepts-const-object-or-string-literal-array.md).
+Further reading: [schema-types.md](https://github.com/Ota-Prokopec/pvl/blob/main/docs/specification/schema/schema-types.md), [ADR-0009](https://github.com/Ota-Prokopec/pvl/blob/main/docs/adr/0009-enum-accepts-const-object-or-string-literal-array.md).

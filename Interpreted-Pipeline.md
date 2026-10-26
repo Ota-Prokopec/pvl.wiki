@@ -138,10 +138,10 @@ That is the cost the compiler removes: every nested Schema is a separate object 
 
 ## Source
 
-*   [`interpretedSchema.ts`](../../packages/schema/src/schemas/interpretedSchema.ts): `validate`, `_validate`, `_runPreModifiers`, `_runPostModifiers`, `_withPreModifier`, `_withPostModifier`, `_withoutModifiers`
-*   [`chainableInterpretedSchema.ts`](../../packages/schema/src/schemas/chainableInterpretedSchema.ts): the five Shared Modifiers
-*   [`modifiers/modifiers.ts`](../../packages/schema/src/modifiers/modifiers.ts): the `Modifier` type
-*   [`modifiers/enums.ts`](../../packages/schema/src/modifiers/enums.ts): `MODIFIER_TAG`
-*   [`pvl.ts`](../../packages/schema/src/pvl.ts): the factories
+*   [`interpretedSchema.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/schema/src/schemas/interpretedSchema.ts): `validate`, `_validate`, `_runPreModifiers`, `_runPostModifiers`, `_withPreModifier`, `_withPostModifier`, `_withoutModifiers`
+*   [`chainableInterpretedSchema.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/schema/src/schemas/chainableInterpretedSchema.ts): the five Shared Modifiers
+*   [`modifiers/modifiers.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/schema/src/modifiers/modifiers.ts): the `Modifier` type
+*   [`modifiers/enums.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/schema/src/modifiers/enums.ts): `MODIFIER_TAG`
+*   [`pvl.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/schema/src/pvl.ts): the factories
 
-Further reading: [pipeline.md](../specification/schema/pipeline.md), [ADR-0010](../adr/0010-modifiers-run-in-chain-order-around-the-type-check.md).
+Further reading: [pipeline.md](https://github.com/Ota-Prokopec/pvl/blob/main/docs/specification/schema/pipeline.md), [ADR-0010](https://github.com/Ota-Prokopec/pvl/blob/main/docs/adr/0010-modifiers-run-in-chain-order-around-the-type-check.md).

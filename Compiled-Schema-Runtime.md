@@ -215,11 +215,11 @@ A function passed to `.refine()` or `.transform()` is always a Runtime Argument:
 
 ## Source
 
-*   [`emitters/emitter.ts`](../../packages/schema-compiler/src/emitters/emitter.ts): `Emitter`, `_emitSchemaParts`, `emitNestedSchemaChecks`, `emitCompiledSchema`
-*   [`emitters/frame.ts`](../../packages/schema-compiler/src/emitters/frame.ts): `Frame.composeChecks`, `Frame.composeSchema`
-*   [`emitters/chainableSchemaEmitter.ts`](../../packages/schema-compiler/src/emitters/chainableSchemaEmitter.ts): the Shared Modifiers
-*   [`emitters/scope.ts`](../../packages/schema-compiler/src/emitters/scope.ts): the numbered locals
-*   [`emitters/emittersTypes.ts`](../../packages/schema-compiler/src/emitters/emittersTypes.ts): `SchemaParts` and the method tables
-*   [`issue.ts`](../../packages/schema-compiler/src/issue.ts): the emitted Issue literals
+*   [`emitters/emitter.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/schema-compiler/src/emitters/emitter.ts): `Emitter`, `_emitSchemaParts`, `emitNestedSchemaChecks`, `emitCompiledSchema`
+*   [`emitters/frame.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/schema-compiler/src/emitters/frame.ts): `Frame.composeChecks`, `Frame.composeSchema`
+*   [`emitters/chainableSchemaEmitter.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/schema-compiler/src/emitters/chainableSchemaEmitter.ts): the Shared Modifiers
+*   [`emitters/scope.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/schema-compiler/src/emitters/scope.ts): the numbered locals
+*   [`emitters/emittersTypes.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/schema-compiler/src/emitters/emittersTypes.ts): `SchemaParts` and the method tables
+*   [`issue.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/schema-compiler/src/issue.ts): the emitted Issue literals
 
-Further reading: [code-generation.md](../specification/schema-compiler/code-generation.md), [compile.md](../specification/schema/compile.md), [ADR-0023](../adr/0023-compiled-schemas-inline-nested-schemas-and-mirror-schema-methods.md), [ADR-0029](../adr/0029-a-compiled-schema-is-a-class-expression-implementing-the-schema-type.md), [ADR-0032](../adr/0032-an-emitter-returns-a-schemas-parts-and-the-frame-composes-them-as-a-pure-function.md).
+Further reading: [code-generation.md](https://github.com/Ota-Prokopec/pvl/blob/main/docs/specification/schema-compiler/code-generation.md), [compile.md](https://github.com/Ota-Prokopec/pvl/blob/main/docs/specification/schema/compile.md), [ADR-0023](https://github.com/Ota-Prokopec/pvl/blob/main/docs/adr/0023-compiled-schemas-inline-nested-schemas-and-mirror-schema-methods.md), [ADR-0029](https://github.com/Ota-Prokopec/pvl/blob/main/docs/adr/0029-a-compiled-schema-is-a-class-expression-implementing-the-schema-type.md), [ADR-0032](https://github.com/Ota-Prokopec/pvl/blob/main/docs/adr/0032-an-emitter-returns-a-schemas-parts-and-the-frame-composes-them-as-a-pure-function.md).

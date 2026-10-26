@@ -107,9 +107,9 @@ if (!((value === undefined))) {
 
 ## Source
 
-*   [`chainableInterpretedSchema.ts`](../../packages/schema/src/schemas/chainableInterpretedSchema.ts): `coerce()`
-*   [`coercions.ts`](../../packages/schema/src/coercions.ts): `coerceToString`, `coerceToNumber`, `coerceToBoolean`, `coerceToBigint`
-*   [`emitters/coercions.ts`](../../packages/schema-compiler/src/emitters/coercions.ts): the same conversions, written as code
-*   [`emitters/emitter.ts`](../../packages/schema-compiler/src/emitters/emitter.ts): `_emitPreModifierSteps`
+*   [`chainableInterpretedSchema.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/schema/src/schemas/chainableInterpretedSchema.ts): `coerce()`
+*   [`coercions.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/schema/src/coercions.ts): `coerceToString`, `coerceToNumber`, `coerceToBoolean`, `coerceToBigint`
+*   [`emitters/coercions.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/schema-compiler/src/emitters/coercions.ts): the same conversions, written as code
+*   [`emitters/emitter.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/schema-compiler/src/emitters/emitter.ts): `_emitPreModifierSteps`
 
-Further reading: [pipeline.md](../specification/schema/pipeline.md#refinements-transforms-coercion), [schema-types.md](../specification/schema/schema-types.md).
+Further reading: [pipeline.md](https://github.com/Ota-Prokopec/pvl/blob/main/docs/specification/schema/pipeline.md#refinements-transforms-coercion), [schema-types.md](https://github.com/Ota-Prokopec/pvl/blob/main/docs/specification/schema/schema-types.md).
