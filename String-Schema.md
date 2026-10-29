@@ -116,7 +116,7 @@ There are no regex-based checks (`.email()`, `.regex()`), to keep every built-in
 ## Source
 
 *   [`stringInterpretedSchema.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/schema/src/schemas/stringInterpretedSchema.ts): `StringInterpretedSchema`, `STRING_SCHEMA_ISSUE_MESSAGE`
-*   [`schemas/stringSchema.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/schema-compiler/src/schemas/stringSchema.ts): `StringSchema`
-*   [`emitters/stringSchemaEmitter.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/schema-compiler/src/emitters/stringSchemaEmitter.ts): `StringSchemaEmitter`
+*   [`schemas/stringSchema.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/compiler/src/schemas/stringSchema.ts): `StringSchema`
+*   [`emitters/stringSchemaEmitter.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/compiler/src/emitters/stringSchemaEmitter.ts): `StringSchemaEmitter`
 
 Further reading: [schema-types.md](https://github.com/Ota-Prokopec/pvl/blob/main/docs/specification/schema/schema-types.md), [ADR-0008](https://github.com/Ota-Prokopec/pvl/blob/main/docs/adr/0008-no-regex-backed-constraints-in-v1.md).

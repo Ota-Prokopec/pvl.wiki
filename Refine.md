@@ -83,7 +83,7 @@ The predicate is passed exactly as you wrote it, so a function you imported or d
 ## Source
 
 *   [`chainableInterpretedSchema.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/schema/src/schemas/chainableInterpretedSchema.ts): `refine()`
-*   [`emitters/chainableSchemaEmitter.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/schema-compiler/src/emitters/chainableSchemaEmitter.ts): `refine`, in `postModifierChecks`, and `_spellParameterTypes`
-*   [`schemas/runtimeArgument.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/schema-compiler/src/schemas/runtimeArgument.ts): `RuntimeArgument`
+*   [`emitters/chainableSchemaEmitter.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/compiler/src/emitters/chainableSchemaEmitter.ts): `refine`, in `postModifierChecks`, and `_spellParameterTypes`
+*   [`schemas/runtimeArgument.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/compiler/src/schemas/runtimeArgument.ts): `RuntimeArgument`
 
 Further reading: [pipeline.md](https://github.com/Ota-Prokopec/pvl/blob/main/docs/specification/schema/pipeline.md#refinements-transforms-coercion), [ADR-0035](https://github.com/Ota-Prokopec/pvl/blob/main/docs/adr/0035-modifiers-compile-to-calls-to-the-users-own-functions-typed-at-their-place-in-the-chain.md).

@@ -75,7 +75,7 @@ _validate(value: unknown, path: ReadonlyArray<PropertyKey>): PvlResult<unknown> 
 ## Source
 
 *   [`chainableInterpretedSchema.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/schema/src/schemas/chainableInterpretedSchema.ts): `nullable()`
-*   [`emitters/chainableSchemaEmitter.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/schema-compiler/src/emitters/chainableSchemaEmitter.ts): `nullable`, in `shortCircuitConditions`
-*   [`emitters/frame.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/schema-compiler/src/emitters/frame.ts): `groupPreModifierSteps`, `composeChecks`
+*   [`emitters/chainableSchemaEmitter.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/compiler/src/emitters/chainableSchemaEmitter.ts): `nullable`, in `shortCircuitConditions`
+*   [`emitters/frame.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/compiler/src/emitters/frame.ts): `groupPreModifierSteps`, `composeChecks`
 
 Further reading: [pipeline.md](https://github.com/Ota-Prokopec/pvl/blob/main/docs/specification/schema/pipeline.md), [ADR-0010](https://github.com/Ota-Prokopec/pvl/blob/main/docs/adr/0010-modifiers-run-in-chain-order-around-the-type-check.md).

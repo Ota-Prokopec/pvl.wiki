@@ -89,7 +89,7 @@ None.
 ## Source
 
 *   [`booleanInterpretedSchema.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/schema/src/schemas/booleanInterpretedSchema.ts): `BooleanInterpretedSchema`, `BOOLEAN_SCHEMA_ISSUE_MESSAGE`
-*   [`schemas/booleanSchema.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/schema-compiler/src/schemas/booleanSchema.ts): `BooleanSchema`
-*   [`emitters/booleanSchemaEmitter.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/schema-compiler/src/emitters/booleanSchemaEmitter.ts): `BooleanSchemaEmitter`
+*   [`schemas/booleanSchema.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/compiler/src/schemas/booleanSchema.ts): `BooleanSchema`
+*   [`emitters/booleanSchemaEmitter.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/compiler/src/emitters/booleanSchemaEmitter.ts): `BooleanSchemaEmitter`
 
 Further reading: [schema-types.md](https://github.com/Ota-Prokopec/pvl/blob/main/docs/specification/schema/schema-types.md).

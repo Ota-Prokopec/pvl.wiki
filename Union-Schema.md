@@ -62,7 +62,7 @@ flowchart TD
 This happens for a union anywhere in a marked Schema: wrapped directly, or as a field or element at any depth. Running `pvl compile` on
 
 ```ts
-import { pvl } from '@pvl/schema';
+import { pvl } from '@pcvl/schema';
 
 export const id = pvl.compile(pvl.union([pvl.string(), pvl.number()]));
 ```
@@ -82,7 +82,7 @@ None.
 ## Source
 
 *   [`unionInterpretedSchema.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/schema/src/schemas/unionInterpretedSchema.ts): `UnionInterpretedSchema`, `UNION_SCHEMA_ISSUE_MESSAGE`
-*   [`schemas/unionSchema.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/schema-compiler/src/schemas/unionSchema.ts): `UnionSchema`
-*   [`schemas/schema.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/schema-compiler/src/schemas/schema.ts): `findUncompilableDiagnostics`
+*   [`schemas/unionSchema.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/compiler/src/schemas/unionSchema.ts): `UnionSchema`
+*   [`schemas/schema.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/compiler/src/schemas/schema.ts): `findUncompilableDiagnostics`
 
-Further reading: [schema-types.md](https://github.com/Ota-Prokopec/pvl/blob/main/docs/specification/schema/schema-types.md), [compilation.md](https://github.com/Ota-Prokopec/pvl/blob/main/docs/specification/schema-compiler/compilation.md#what-reads-statically).
+Further reading: [schema-types.md](https://github.com/Ota-Prokopec/pvl/blob/main/docs/specification/schema/schema-types.md), [compilation.md](https://github.com/Ota-Prokopec/pvl/blob/main/docs/specification/compiler/compilation.md#what-reads-statically).

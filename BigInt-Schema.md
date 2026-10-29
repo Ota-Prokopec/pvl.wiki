@@ -106,7 +106,7 @@ flowchart TD
 ## Source
 
 *   [`bigintInterpretedSchema.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/schema/src/schemas/bigintInterpretedSchema.ts): `BigintInterpretedSchema`, `BIGINT_SCHEMA_ISSUE_MESSAGE`
-*   [`schemas/bigintSchema.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/schema-compiler/src/schemas/bigintSchema.ts): `BigintSchema`
-*   [`emitters/bigintSchemaEmitter.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/schema-compiler/src/emitters/bigintSchemaEmitter.ts): `BigintSchemaEmitter`
+*   [`schemas/bigintSchema.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/compiler/src/schemas/bigintSchema.ts): `BigintSchema`
+*   [`emitters/bigintSchemaEmitter.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/compiler/src/emitters/bigintSchemaEmitter.ts): `BigintSchemaEmitter`
 
 Further reading: [schema-types.md](https://github.com/Ota-Prokopec/pvl/blob/main/docs/specification/schema/schema-types.md).

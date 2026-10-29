@@ -94,7 +94,7 @@ None.
 ## Source
 
 *   [`literalInterpretedSchema.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/schema/src/schemas/literalInterpretedSchema.ts): `LiteralInterpretedSchema`, `LITERAL_SCHEMA_ISSUE_MESSAGE`
-*   [`schemas/literalSchema.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/schema-compiler/src/schemas/literalSchema.ts): `LiteralSchema`
-*   [`emitters/literalSchemaEmitter.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/schema-compiler/src/emitters/literalSchemaEmitter.ts): `LiteralSchemaEmitter`
+*   [`schemas/literalSchema.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/compiler/src/schemas/literalSchema.ts): `LiteralSchema`
+*   [`emitters/literalSchemaEmitter.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/compiler/src/emitters/literalSchemaEmitter.ts): `LiteralSchemaEmitter`
 
-Further reading: [schema-types.md](https://github.com/Ota-Prokopec/pvl/blob/main/docs/specification/schema/schema-types.md), [compilation.md](https://github.com/Ota-Prokopec/pvl/blob/main/docs/specification/schema-compiler/compilation.md#what-reads-statically).
+Further reading: [schema-types.md](https://github.com/Ota-Prokopec/pvl/blob/main/docs/specification/schema/schema-types.md), [compilation.md](https://github.com/Ota-Prokopec/pvl/blob/main/docs/specification/compiler/compilation.md#what-reads-statically).

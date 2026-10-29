@@ -238,8 +238,8 @@ The parent's own `_validate` still inlines the field's checks: it never calls `s
 ## Source
 
 *   [`objectInterpretedSchema.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/schema/src/schemas/objectInterpretedSchema.ts): `ObjectInterpretedSchema`, the unknown-key modifiers, `OBJECT_SCHEMA_ISSUE_MESSAGE`
-*   [`schemas/objectSchema.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/schema-compiler/src/schemas/objectSchema.ts): `ObjectSchema`
-*   [`emitters/objectSchemaEmitter.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/schema-compiler/src/emitters/objectSchemaEmitter.ts): `ObjectSchemaEmitter`
-*   [`emitters/frame.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/schema-compiler/src/emitters/frame.ts): `composeCompositeStatements`
+*   [`schemas/objectSchema.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/compiler/src/schemas/objectSchema.ts): `ObjectSchema`
+*   [`emitters/objectSchemaEmitter.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/compiler/src/emitters/objectSchemaEmitter.ts): `ObjectSchemaEmitter`
+*   [`emitters/frame.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/compiler/src/emitters/frame.ts): `composeCompositeStatements`
 
 Further reading: [schema-types.md](https://github.com/Ota-Prokopec/pvl/blob/main/docs/specification/schema/schema-types.md), [standalone-keys.md](https://github.com/Ota-Prokopec/pvl/blob/main/docs/specification/standalone-keys.md), [ADR-0007](https://github.com/Ota-Prokopec/pvl/blob/main/docs/adr/0007-object-strips-unknown-keys-by-default.md), [ADR-0012](https://github.com/Ota-Prokopec/pvl/blob/main/docs/adr/0012-composite-schemas-collect-every-issue.md), [ADR-0036](https://github.com/Ota-Prokopec/pvl/blob/main/docs/adr/0036-standalone-keys-are-reinstated-and-shape-and-element-survive-every-call-but-transform.md).
