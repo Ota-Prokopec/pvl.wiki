@@ -10,6 +10,7 @@
 
 *   [Optional](./Optional)
 *   [Nullable](./Nullable)
+*   [Default](./Default)
 *   [Coerce](./Coerce)
 *   [Refine](./Refine)
 *   [Transform](./Transform)
