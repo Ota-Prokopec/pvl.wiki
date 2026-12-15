@@ -61,7 +61,7 @@ flowchart LR
 
 ## Interpreted
 
-`MapInterpretedSchema` holds the key Schema and the value Schema. `_checkType` checks the slot, then, for every entry in iteration order, calls the key Schema's own `_validate` with `index, 'key'` added to the path and the value Schema's with `index, 'value'`. Each runs its whole [pipeline](./Interpreted-Pipeline).
+`MapInterpretedSchema` holds the key Schema and the value Schema. `_checkType` checks the slot, reporting `INVALID_TYPE`, `"Expected map"`, or the `{ message }` passed to `pvl.map(key, value, { message })` ([ADR-0060](https://github.com/Ota-Prokopec/pvl/blob/main/docs/adr/0060-a-factory-takes-a-trailing-message-for-its-own-check.md)), which never reaches a key's or a value's Issues, then, for every entry in iteration order, calls the key Schema's own `_validate` with `index, 'key'` added to the path and the value Schema's with `index, 'value'`. Each runs its whole [pipeline](./Interpreted-Pipeline).
 
 ```mermaid
 flowchart TD
@@ -131,7 +131,8 @@ pvl.map(pvl.string(), pvl.number()).key; // undefined
 
 ## Source
 
-*   [`mapInterpretedSchema.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/schema/src/schemas/mapInterpretedSchema.ts): `MapInterpretedSchema`, `MAP_SCHEMA_ISSUE_MESSAGE`
+*   [`mapInterpretedSchema.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/schema/src/schemas/mapInterpretedSchema.ts): `MapInterpretedSchema`
+*   [`defaultMessages.json`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/schema/src/defaultMessages.json): `mapSchema`, its default message
 *   [`schemas/mapSchema.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/compiler/src/schemas/mapSchema.ts): `MapSchema`
 *   [`emitters/mapSchemaEmitter.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/compiler/src/emitters/mapSchemaEmitter.ts): `MapSchemaEmitter`
 *   [`emitters/utils/elements.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/compiler/src/emitters/utils/elements.ts): `emitElementLoop` and `emitElementProperties`, shared with the array and the Set

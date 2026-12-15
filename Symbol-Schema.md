@@ -33,7 +33,7 @@ flowchart LR
 
 `SymbolInterpretedSchema` runs the [interpreted pipeline](./Interpreted-Pipeline). Its own part:
 
-*   **`_checkType`**: `typeof value !== 'symbol'` reports `INVALID_TYPE`, `"Expected symbol"`. A valid symbol comes out as itself.
+*   **`_checkType`**: `typeof value !== 'symbol'` reports `INVALID_TYPE`, `"Expected symbol"`; a `{ message }` passed to the factory replaces that message and keeps the code ([ADR-0060](https://github.com/Ota-Prokopec/pvl/blob/main/docs/adr/0060-a-factory-takes-a-trailing-message-for-its-own-check.md)). A valid symbol comes out as itself.
 
 ```mermaid
 flowchart TD
@@ -91,7 +91,8 @@ None.
 
 ## Source
 
-*   [`symbolInterpretedSchema.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/schema/src/schemas/symbolInterpretedSchema.ts): `SymbolInterpretedSchema`, `SYMBOL_SCHEMA_ISSUE_MESSAGE`
+*   [`symbolInterpretedSchema.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/schema/src/schemas/symbolInterpretedSchema.ts): `SymbolInterpretedSchema`
+*   [`defaultMessages.json`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/schema/src/defaultMessages.json): `symbolSchema`, its default message
 *   [`schemas/symbolSchema.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/compiler/src/schemas/symbolSchema.ts): `SymbolSchema`
 *   [`emitters/symbolSchemaEmitter.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/compiler/src/emitters/symbolSchemaEmitter.ts): `SymbolSchemaEmitter`
 

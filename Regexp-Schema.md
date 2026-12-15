@@ -35,7 +35,7 @@ flowchart LR
 
 `RegexpInterpretedSchema` runs the [interpreted pipeline](./Interpreted-Pipeline). Its own part:
 
-*   **`_checkType`**: `Reflect.get(RegExp.prototype, 'source', value)` inside a `try`. A throw reports `INVALID_TYPE`, `"Expected regexp"`. A valid RegExp comes out as itself.
+*   **`_checkType`**: `Reflect.get(RegExp.prototype, 'source', value)` inside a `try`. A throw reports `INVALID_TYPE`, `"Expected regexp"`; a `{ message }` passed to the factory replaces that message and keeps the code ([ADR-0060](https://github.com/Ota-Prokopec/pvl/blob/main/docs/adr/0060-a-factory-takes-a-trailing-message-for-its-own-check.md)). A valid RegExp comes out as itself.
 
 ```mermaid
 flowchart TD
@@ -99,7 +99,8 @@ None.
 
 ## Source
 
-*   [`regexpInterpretedSchema.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/schema/src/schemas/regexpInterpretedSchema.ts): `RegexpInterpretedSchema`, `REGEXP_SCHEMA_ISSUE_MESSAGE`
+*   [`regexpInterpretedSchema.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/schema/src/schemas/regexpInterpretedSchema.ts): `RegexpInterpretedSchema`
+*   [`defaultMessages.json`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/schema/src/defaultMessages.json): `regexpSchema`, its default message
 *   [`schemas/regexpSchema.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/compiler/src/schemas/regexpSchema.ts): `RegexpSchema`
 *   [`emitters/regexpSchemaEmitter.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/compiler/src/emitters/regexpSchemaEmitter.ts): `RegexpSchemaEmitter`
 

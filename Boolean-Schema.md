@@ -27,7 +27,7 @@ flowchart LR
 
 `BooleanInterpretedSchema` runs the [interpreted pipeline](./Interpreted-Pipeline). Its own parts:
 
-*   **`_checkType`**: `typeof value !== 'boolean'` reports `INVALID_TYPE`, `"Expected boolean"`.
+*   **`_checkType`**: `typeof value !== 'boolean'` reports `INVALID_TYPE`, `"Expected boolean"`; a `{ message }` passed to the factory replaces that message and keeps the code ([ADR-0060](https://github.com/Ota-Prokopec/pvl/blob/main/docs/adr/0060-a-factory-takes-a-trailing-message-for-its-own-check.md)).
 *   **`_coerceInput`**: `coerceToBoolean`, for [`.coerce()`](./Coerce): a `string`, `number` or `bigint` becomes `Boolean(value)`. That is JavaScript truthiness, so every non-empty string, `'false'` included, becomes `true`.
 
 ```mermaid
@@ -88,7 +88,7 @@ None.
 
 ## Source
 
-*   [`booleanInterpretedSchema.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/schema/src/schemas/booleanInterpretedSchema.ts): `BooleanInterpretedSchema`, `BOOLEAN_SCHEMA_ISSUE_MESSAGE`
+*   [`booleanInterpretedSchema.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/schema/src/schemas/booleanInterpretedSchema.ts): `BooleanInterpretedSchema`
 *   [`schemas/booleanSchema.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/compiler/src/schemas/booleanSchema.ts): `BooleanSchema`
 *   [`emitters/booleanSchemaEmitter.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/compiler/src/emitters/booleanSchemaEmitter.ts): `BooleanSchemaEmitter`
 

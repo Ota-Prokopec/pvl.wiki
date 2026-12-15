@@ -31,7 +31,7 @@ flowchart LR
 
 `NeverInterpretedSchema` runs the [interpreted pipeline](./Interpreted-Pipeline). Its own part:
 
-*   **`_checkType`**: reports `INVALID_TYPE`, `"Expected never"`, for every value that reaches it. Only a short-circuiting `.optional()` or `.nullable()` lets a value through, before it runs.
+*   **`_checkType`**: reports `INVALID_TYPE`, `"Expected never"`, for every value that reaches it; a `{ message }` passed to the factory replaces that message and keeps the code ([ADR-0060](https://github.com/Ota-Prokopec/pvl/blob/main/docs/adr/0060-a-factory-takes-a-trailing-message-for-its-own-check.md)). Only a short-circuiting `.optional()` or `.nullable()` lets a value through, before it runs.
 
 ```mermaid
 flowchart TD
@@ -88,7 +88,8 @@ None.
 
 ## Source
 
-*   [`neverInterpretedSchema.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/schema/src/schemas/neverInterpretedSchema.ts): `NeverInterpretedSchema`, `NEVER_SCHEMA_ISSUE_MESSAGE`
+*   [`neverInterpretedSchema.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/schema/src/schemas/neverInterpretedSchema.ts): `NeverInterpretedSchema`
+*   [`defaultMessages.json`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/schema/src/defaultMessages.json): `neverSchema`, its default message
 *   [`schemas/neverSchema.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/compiler/src/schemas/neverSchema.ts): `NeverSchema`
 *   [`emitters/neverSchemaEmitter.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/compiler/src/emitters/neverSchemaEmitter.ts): `NeverSchemaEmitter`
 

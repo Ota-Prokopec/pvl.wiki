@@ -6,7 +6,7 @@
 const balance = pvl.bigint().min(0n);
 
 balance.validate(100n); // { value: 100n }
-balance.validate(-1n); // { issues: [{ code: 'TOO_SMALL', message: 'Bigint must be greater than or equal to 0' }] }
+balance.validate(-1n); // { issues: [{ code: 'TOO_SMALL', message: 'Bigint is too small' }] }
 balance.validate(100); // { issues: [{ code: 'INVALID_TYPE', message: 'Expected bigint' }] }
 ```
 
@@ -32,7 +32,7 @@ flowchart LR
 
 `BigintInterpretedSchema` runs the [interpreted pipeline](./Interpreted-Pipeline). Its own parts:
 
-*   **`_checkType`**: `typeof value !== 'bigint'` reports `INVALID_TYPE`, `"Expected bigint"`.
+*   **`_checkType`**: `typeof value !== 'bigint'` reports `INVALID_TYPE`, `"Expected bigint"`; a `{ message }` passed to the factory replaces that message and keeps the code ([ADR-0060](https://github.com/Ota-Prokopec/pvl/blob/main/docs/adr/0060-a-factory-takes-a-trailing-message-for-its-own-check.md)).
 *   **`.min()`, `.max()`**: each appends a [post-modifier](./Concepts#pre-modifier-and-post-modifier) comparing with `>=` / `<=` against a `bigint` bound.
 *   **`_coerceInput`**: `coerceToBigint`, for [`.coerce()`](./Coerce): a `string` or `number` goes through `BigInt(value)`. When `BigInt()` throws (`'12.5'`, `1.5`), the value is left as it is, and the type check rejects it.
 
@@ -79,7 +79,7 @@ _validate(value: unknown, path: ReadonlyArray<PropertyKey>): PvlResult<unknown> 
     issues.push({ code: "INVALID_TYPE", message: "Expected bigint", path: path.length > 0 ? path : undefined });
   } else {
     if (value < 0n) {
-      issues.push({ code: "TOO_SMALL", message: "Bigint must be greater than or equal to 0", path: path.length > 0 ? path : undefined });
+      issues.push({ code: "TOO_SMALL", message: "Bigint is too small", path: path.length > 0 ? path : undefined });
     }
   }
   return issues.length > 0 ? { issues } : { value };
@@ -98,14 +98,14 @@ flowchart TD
 
 ## Local Modifiers
 
-| Method                  | Issue code  | Default message                             | Interpreted passes when | Compiled fails when |
-| ----------------------- | ----------- | ------------------------------------------- | ----------------------- | ------------------- |
-| `.min(n, { message }?)` | `TOO_SMALL` | `Bigint must be greater than or equal to n` | `value >= n`            | `value < n`         |
-| `.max(n, { message }?)` | `TOO_BIG`   | `Bigint must be less than or equal to n`    | `value <= n`            | `value > n`         |
+| Method                  | Issue code  | Default message       | Interpreted passes when | Compiled fails when |
+| ----------------------- | ----------- | --------------------- | ----------------------- | ------------------- |
+| `.min(n, { message }?)` | `TOO_SMALL` | `Bigint is too small` | `value >= n`            | `value < n`         |
+| `.max(n, { message }?)` | `TOO_BIG`   | `Bigint is too big`   | `value <= n`            | `value > n`         |
 
 ## Source
 
-*   [`bigintInterpretedSchema.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/schema/src/schemas/bigintInterpretedSchema.ts): `BigintInterpretedSchema`, `BIGINT_SCHEMA_ISSUE_MESSAGE`
+*   [`bigintInterpretedSchema.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/schema/src/schemas/bigintInterpretedSchema.ts): `BigintInterpretedSchema`
 *   [`schemas/bigintSchema.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/compiler/src/schemas/bigintSchema.ts): `BigintSchema`
 *   [`emitters/bigintSchemaEmitter.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/compiler/src/emitters/bigintSchemaEmitter.ts): `BigintSchemaEmitter`
 

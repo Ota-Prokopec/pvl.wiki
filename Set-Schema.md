@@ -53,7 +53,7 @@ flowchart LR
 
 ## Interpreted
 
-`SetInterpretedSchema` holds the item Schema. `_checkType` checks the slot, then calls the item Schema's own `_validate` on every item, in iteration order, with the item's index added to the path. Each item runs the item's whole [pipeline](./Interpreted-Pipeline).
+`SetInterpretedSchema` holds the item Schema. `_checkType` checks the slot, reporting `INVALID_TYPE`, `"Expected set"`, or the `{ message }` passed to `pvl.set(item, { message })` ([ADR-0060](https://github.com/Ota-Prokopec/pvl/blob/main/docs/adr/0060-a-factory-takes-a-trailing-message-for-its-own-check.md)), which never reaches an item's Issues, then calls the item Schema's own `_validate` on every item, in iteration order, with the item's index added to the path. Each item runs the item's whole [pipeline](./Interpreted-Pipeline).
 
 ```mermaid
 flowchart TD
@@ -117,7 +117,8 @@ pvl.set(pvl.string()).element; // undefined
 
 ## Source
 
-*   [`setInterpretedSchema.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/schema/src/schemas/setInterpretedSchema.ts): `SetInterpretedSchema`, `SET_SCHEMA_ISSUE_MESSAGE`
+*   [`setInterpretedSchema.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/schema/src/schemas/setInterpretedSchema.ts): `SetInterpretedSchema`
+*   [`defaultMessages.json`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/schema/src/defaultMessages.json): `setSchema`, its default message
 *   [`schemas/setSchema.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/compiler/src/schemas/setSchema.ts): `SetSchema`
 *   [`emitters/setSchemaEmitter.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/compiler/src/emitters/setSchemaEmitter.ts): `SetSchemaEmitter`
 *   [`emitters/utils/elements.ts`](https://github.com/Ota-Prokopec/pvl/blob/main/packages/compiler/src/emitters/utils/elements.ts): `emitElementLoop` and `emitElementProperties`, shared with the array and the [Map](./Map-Schema)
