@@ -40,14 +40,23 @@ Every schema has these six. Each page shows the Modifier interpreted and compile
 
 ## Schemas
 
-| Schema                         | Accepts                                    | Compiles? |
-| ------------------------------ | ------------------------------------------ | --------- |
-| [String](./String-Schema)   | a `string`                                 | yes       |
-| [Number](./Number-Schema)   | a `number` that isn't `NaN`                | yes       |
-| [BigInt](./BigInt-Schema)   | a `bigint`                                 | yes       |
-| [Boolean](./Boolean-Schema) | `true` or `false`                          | yes       |
-| [Literal](./Literal-Schema) | exactly one value                          | yes       |
-| [Enum](./Enum-Schema)       | one of a set of strings and numbers        | yes       |
-| [Object](./Object-Schema)   | an object whose fields match their schemas | yes       |
-| [Array](./Array-Schema)     | an array whose elements match one schema   | yes       |
-| [Union](./Union-Schema)     | a value one of several schemas accepts     | not yet   |
+| Schema                           | Accepts                                    | Compiles? |
+| -------------------------------- | ------------------------------------------ | --------- |
+| [String](./String-Schema)     | a `string`                                 | yes       |
+| [Number](./Number-Schema)     | a `number` that isn't `NaN`                | yes       |
+| [BigInt](./BigInt-Schema)     | a `bigint`                                 | yes       |
+| [Boolean](./Boolean-Schema)   | `true` or `false`                          | yes       |
+| [Symbol](./Symbol-Schema)     | a `symbol`                                 | yes       |
+| [Date](./Date-Schema)         | a valid `Date`, from any realm             | yes       |
+| [Function](./Function-Schema) | any callable                               | yes       |
+| [Regexp](./Regexp-Schema)     | a `RegExp`, from any realm                 | yes       |
+| [Instance](./Instance-Schema) | an `instanceof` a given class              | yes       |
+| [Never](./Never-Schema)       | nothing, `undefined`/`null` by Modifier    | yes       |
+| [Any](./Any-Schema)           | every value, typed `unknown`               | yes       |
+| [Literal](./Literal-Schema)   | exactly one value                          | yes       |
+| [Enum](./Enum-Schema)         | one of a set of strings and numbers        | yes       |
+| [Object](./Object-Schema)     | an object whose fields match their schemas | yes       |
+| [Array](./Array-Schema)       | an array whose elements match one schema   | yes       |
+| [Set](./Set-Schema)           | a `Set` whose items match one schema       | yes       |
+| [Map](./Map-Schema)           | a `Map` whose keys and values match theirs | yes       |
+| [Union](./Union-Schema)       | a value one of several schemas accepts     | not yet   |
